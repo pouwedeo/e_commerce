@@ -1,3 +1,5 @@
+
+"Clean customer table"
 with cleaned_customer as (
 select nullif(trim(regexp_replace(customer_id,'\\s+', '')), '') as customer_id,
     nullif(trim(last_name), '') as last_name,

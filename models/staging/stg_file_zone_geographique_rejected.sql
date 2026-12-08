@@ -1,3 +1,4 @@
+"Select rejected zone geographique data"
 {{
     config(
         materialized='incremental',

@@ -1,3 +1,5 @@
+
+"Select rejected category data"
 {{
     config(
         materialized = 'incremental',

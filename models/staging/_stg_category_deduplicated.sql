@@ -1,3 +1,5 @@
+"Clean category table"
+
 with cleaned_category as ( 
 select nullif(trim(cd_category), '') as cd_category,
        nullif(trim(regexp_replace(initcap(lib_category), '\\s+', '')), '') as lib_category

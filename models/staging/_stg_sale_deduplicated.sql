@@ -1,4 +1,4 @@
-
+"Clean sale data"
 with clean_sale as(
      select nullif(trim(customer_id), '') as customer_id,
             nullif(trim(sale_id), '') as sale_id, 

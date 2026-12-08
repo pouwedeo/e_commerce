@@ -1,3 +1,4 @@
+"Clean product table"
 with clean_product as(
      select nullif(trim(cd_product), '') as cd_product,
             nullif(trim(regexp_replace(initcap(lib_product), '\\s+')), '') as lib_product,

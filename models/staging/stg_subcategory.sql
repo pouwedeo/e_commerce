@@ -1,3 +1,5 @@
+ "Select subcategory"
+ 
  select cd_subcategory, lib_subcategory, cd_category
   from {{ref('_stg_subcategory_deduplicated')}}
   where rn = 1 and lib_subcategory is not null

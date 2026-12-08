@@ -1,3 +1,4 @@
+"Select rejected product data"
 {{
     config(
         MATERIALIZED = 'incremental',

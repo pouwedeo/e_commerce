@@ -1,3 +1,5 @@
+"Select zone geographique data"
+
 select code_commune_postal, postal_commune_name, code_postal, full_commune_name, code_department, department_name, code_region, region_name
 from {{ ref('_stg_file_zone_geographique_deduplicated') }}
 where 

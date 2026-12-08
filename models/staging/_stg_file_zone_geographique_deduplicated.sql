@@ -1,3 +1,4 @@
+"Clean zone geographique data"
 with cleaned_file_zone_geographique as
 (
     select  

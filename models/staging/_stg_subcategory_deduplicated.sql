@@ -1,3 +1,5 @@
+"Clean subcategory data"
+
 with cleaned_subcategory as (
 select nullif(trim(cd_subcategory), '') as cd_subcategory,
     nullif(trim(initcap(lib_subcategory)),'') as lib_subcategory, 
