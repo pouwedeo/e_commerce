@@ -1,3 +1,5 @@
+
+"Create fact sale"
 WITH sale_detail AS(
     select s.sale_id, s.dt_sale, s.customer_id, 
         d.cd_product, d.quantity_sold, d.sale_price

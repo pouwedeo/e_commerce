@@ -1,3 +1,4 @@
+"Create dim customer"
 select 
 row_number() over(order by c.dbt_scd_id) as id_dim_customer,
 c.dbt_valid_from as valid_from,

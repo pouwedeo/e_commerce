@@ -1,3 +1,5 @@
+"Create dim region"
+
 with distinct_category as (
    select distinct code_region, region_name from {{('stg_file_zone_geographique')}}
 ),

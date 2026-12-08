@@ -1,4 +1,4 @@
-
+"Create dim product"
 select 
  row_number() over(ORDER BY p.dbt_scd_id)   as dim_product,
  p.dbt_valid_from as valid_from,

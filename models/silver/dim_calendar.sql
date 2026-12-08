@@ -1,3 +1,4 @@
+"difine caladar table"
 WITH generate_date as
 (
     SELECT 

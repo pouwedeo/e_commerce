@@ -1,3 +1,4 @@
+"Create dim calader for gold stage"
 {{config( alias = 'dim_calendar')}}
 with select_min_max as 
     (

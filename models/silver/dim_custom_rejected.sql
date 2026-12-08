@@ -1,3 +1,4 @@
+"Create dim customer rejected"
 select 
 c.customer_id, c.first_name, c.last_name, p.id_dim_postal_code, t.dim_cd_type_customer,
 convert_timezone('Europe/Paris', CURRENT_TIMESTAMP()) as rejected_at,

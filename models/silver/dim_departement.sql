@@ -1,3 +1,4 @@
+"create dim departement" 
 with distinct_department as (
    select distinct code_department, department_name, code_region from {{ref('stg_file_zone_geographique')}}
 ),

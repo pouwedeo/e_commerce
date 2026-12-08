@@ -1,3 +1,5 @@
+"Create fact sale for gold stage"
+
 select 
         sale_id,
         id_dim_calendar,
